@@ -1,0 +1,247 @@
+{
+ "updated": "2026-12-22",
+ "cities": [
+  {
+   "id": "TPE",
+   "n": "Taipei",
+   "c": "Taiwan",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 845,
+     "a": "2027-01-31",
+     "b": "2027-02-17",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix",
+     "c": "TPE"
+    },
+    {
+     "p": 908,
+     "a": "2027-04-08",
+     "b": "2027-05-04",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "c": "TPE"
+    }
+   ]
+  },
+  {
+   "id": "BKK",
+   "n": "Bangkok",
+   "c": "Thailand",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 861,
+     "a": "2027-03-05",
+     "b": "2027-03-19",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix",
+     "c": "BKK"
+    },
+    {
+     "p": 942,
+     "a": "2027-03-25",
+     "b": "2027-04-22",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "c": "BKK"
+    }
+   ]
+  },
+  {
+   "id": "MNL",
+   "n": "Manila",
+   "c": "Philippines",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 898,
+     "a": "2027-02-03",
+     "b": "2027-04-07",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix",
+     "c": "MNL"
+    },
+    {
+     "p": 915,
+     "a": "2027-04-10",
+     "b": "2027-05-01",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
+     "c": "MNL"
+    },
+    {
+     "p": 915,
+     "a": "2027-05-11",
+     "b": "2027-06-01",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "c": "MNL"
+    }
+   ]
+  },
+  {
+   "id": "SGN",
+   "n": "Ho Chi Minh City",
+   "c": "Vietnam",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 914,
+     "a": "2027-02-21",
+     "b": "2027-04-09",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix-to-vietnam",
+     "c": "SGN"
+    },
+    {
+     "p": 925,
+     "a": "2027-02-19",
+     "b": "2027-03-12",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix",
+     "c": "SGN"
+    }
+   ]
+  },
+  {
+   "id": "TYO",
+   "n": "Tokyo",
+   "c": "Japan",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 1002,
+     "a": "2027-04-28",
+     "b": "2027-05-12",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "c": "NRT",
+     "n": "Another STARLUX page lists Tokyo from $1,203, so check this one closely."
+    },
+    {
+     "p": 1199,
+     "a": "2027-01-17",
+     "b": "2027-02-05",
+     "air": "Japan Airlines",
+     "u": "https://www.jal.co.jp/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "TYO"
+    },
+    {
+     "p": 1199,
+     "a": "2027-02-01",
+     "b": "2027-02-17",
+     "air": "Japan Airlines",
+     "u": "https://www.jal.co.jp/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "TYO"
+    },
+    {
+     "p": 1241,
+     "a": "2027-04-14",
+     "b": "2027-04-28",
+     "air": "Japan Airlines",
+     "u": "https://www.jal.co.jp/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "HND"
+    }
+   ]
+  },
+  {
+   "id": "LON",
+   "n": "London",
+   "c": "United Kingdom",
+   "r": "Europe",
+   "f": [
+    {
+     "p": 908,
+     "a": "2027-03-29",
+     "b": "2027-04-13",
+     "air": "Virgin Atlantic",
+     "u": "https://flights.virginatlantic.com/en-us/flights-from-phoenix",
+     "c": "LHR"
+    },
+    {
+     "p": 933,
+     "a": "2027-03-23",
+     "b": "2027-04-07",
+     "air": "Virgin Atlantic",
+     "u": "https://flights.virginatlantic.com/en-us/flights-from-phoenix-to-london",
+     "c": "LHR"
+    },
+    {
+     "p": 933,
+     "a": "2027-05-02",
+     "b": "2027-10-01",
+     "air": "Virgin Atlantic",
+     "u": "https://flights.virginatlantic.com/en-us/flights-from-phoenix-to-london",
+     "c": "LHR",
+     "n": "This is a five-month stay, so check UK entry rules first."
+    }
+   ]
+  },
+  {
+   "id": "PAR",
+   "n": "Paris",
+   "c": "France",
+   "r": "Europe",
+   "f": [
+    {
+     "p": 1325,
+     "a": "2027-03-29",
+     "b": "2027-04-18",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix",
+     "c": "CDG"
+    }
+   ]
+  },
+  {
+   "id": "DEL",
+   "n": "Delhi",
+   "c": "India",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 1364,
+     "a": "2027-04-04",
+     "b": "2027-04-26",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix",
+     "c": "DEL"
+    },
+    {
+     "p": 1415,
+     "a": "2027-05-29",
+     "b": "2027-07-06",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix",
+     "c": "DEL"
+    },
+    {
+     "p": 1563,
+     "a": "2027-02-11",
+     "b": "2027-03-03",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-india",
+     "c": "DEL"
+    }
+   ]
+  },
+  {
+   "id": "BOM",
+   "n": "Mumbai",
+   "c": "India",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 1342,
+     "a": "2027-07-15",
+     "b": "2027-08-10",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix",
+     "c": "BOM"
+    }
+   ]
+  }
+ ]
+}
