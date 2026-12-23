@@ -17,10 +17,58 @@
     },
     {
      "p": 908,
+     "a": "2027-02-14",
+     "b": "2027-03-11",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-taipei",
+     "c": "TPE"
+    },
+    {
+     "p": 908,
+     "a": "2027-03-30",
+     "b": "2027-04-13",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-taipei",
+     "c": "TPE"
+    },
+    {
+     "p": 908,
+     "a": "2027-04-04",
+     "b": "2027-05-01",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-taipei",
+     "c": "TPE"
+    },
+    {
+     "p": 908,
      "a": "2027-04-08",
      "b": "2027-05-04",
      "air": "STARLUX",
-     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-taipei",
+     "c": "TPE"
+    },
+    {
+     "p": 908,
+     "a": "2027-04-22",
+     "b": "2027-05-16",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-taipei",
+     "c": "TPE"
+    },
+    {
+     "p": 908,
+     "a": "2027-05-01",
+     "b": "2027-05-15",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-taipei",
+     "c": "TPE"
+    },
+    {
+     "p": 1017,
+     "a": "2027-05-14",
+     "b": "2027-06-13",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix-to-taipei",
      "c": "TPE"
     }
    ]
@@ -46,6 +94,54 @@
      "air": "STARLUX",
      "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
      "c": "BKK"
+    },
+    {
+     "p": 942,
+     "a": "2027-03-28",
+     "b": "2027-04-27",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "c": "BKK"
+    },
+    {
+     "p": 942,
+     "a": "2027-04-06",
+     "b": "2027-05-06",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "c": "BKK"
+    },
+    {
+     "p": 962,
+     "a": "2027-04-20",
+     "b": "2027-05-20",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
+     "c": "BKK"
+    },
+    {
+     "p": 962,
+     "a": "2027-04-24",
+     "b": "2027-05-20",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
+     "c": "BKK"
+    },
+    {
+     "p": 962,
+     "a": "2027-04-27",
+     "b": "2027-05-20",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
+     "c": "BKK"
+    },
+    {
+     "p": 962,
+     "a": "2027-05-02",
+     "b": "2027-05-20",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
+     "c": "BKK"
     }
    ]
   },
@@ -65,8 +161,40 @@
     },
     {
      "p": 915,
+     "a": "2027-02-18",
+     "b": "2027-03-11",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
+     "c": "MNL"
+    },
+    {
+     "p": 915,
+     "a": "2027-03-30",
+     "b": "2027-04-20",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
+     "c": "MNL"
+    },
+    {
+     "p": 915,
      "a": "2027-04-10",
      "b": "2027-05-01",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
+     "c": "MNL"
+    },
+    {
+     "p": 915,
+     "a": "2027-04-15",
+     "b": "2027-05-06",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
+     "c": "MNL"
+    },
+    {
+     "p": 915,
+     "a": "2027-04-24",
+     "b": "2027-05-15",
      "air": "STARLUX",
      "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
      "c": "MNL"
@@ -76,7 +204,15 @@
      "a": "2027-05-11",
      "b": "2027-06-01",
      "air": "STARLUX",
-     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
+     "c": "MNL"
+    },
+    {
+     "p": 942,
+     "a": "2027-01-19",
+     "b": "2027-02-11",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-manila",
      "c": "MNL"
     }
    ]
@@ -102,6 +238,54 @@
      "air": "China Airlines",
      "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix",
      "c": "SGN"
+    },
+    {
+     "p": 1027,
+     "a": "2027-04-04",
+     "b": "2027-04-27",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-ho-chi-minh-city",
+     "c": "SGN"
+    },
+    {
+     "p": 1027,
+     "a": "2027-04-09",
+     "b": "2027-05-07",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-ho-chi-minh-city",
+     "c": "SGN"
+    },
+    {
+     "p": 1027,
+     "a": "2027-04-11",
+     "b": "2027-05-04",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-ho-chi-minh-city",
+     "c": "SGN"
+    },
+    {
+     "p": 1027,
+     "a": "2027-05-07",
+     "b": "2027-06-04",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-ho-chi-minh-city",
+     "c": "SGN"
+    },
+    {
+     "p": 1027,
+     "a": "2027-05-08",
+     "b": "2027-06-05",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-ho-chi-minh-city",
+     "c": "SGN"
+    },
+    {
+     "p": 1027,
+     "a": "2027-05-09",
+     "b": "2027-06-01",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-ho-chi-minh-city",
+     "c": "SGN"
     }
    ]
   },
@@ -113,12 +297,35 @@
    "f": [
     {
      "p": 1002,
+     "a": "2027-04-21",
+     "b": "2027-05-12",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "NRT"
+    },
+    {
+     "p": 1002,
      "a": "2027-04-28",
      "b": "2027-05-12",
      "air": "STARLUX",
-     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix",
-     "c": "NRT",
-     "n": "Another STARLUX page lists Tokyo from $1,203, so check this one closely."
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "NRT"
+    },
+    {
+     "p": 1199,
+     "a": "2027-01-06",
+     "b": "2027-01-20",
+     "air": "Japan Airlines",
+     "u": "https://www.jal.co.jp/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "TYO"
+    },
+    {
+     "p": 1199,
+     "a": "2027-01-12",
+     "b": "2027-02-03",
+     "air": "Japan Airlines",
+     "u": "https://www.jal.co.jp/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "TYO"
     },
     {
      "p": 1199,
@@ -137,12 +344,20 @@
      "c": "TYO"
     },
     {
-     "p": 1241,
-     "a": "2027-04-14",
-     "b": "2027-04-28",
-     "air": "Japan Airlines",
-     "u": "https://www.jal.co.jp/flights/en-us/flights-from-phoenix-to-tokyo",
-     "c": "HND"
+     "p": 1203,
+     "a": "2027-02-14",
+     "b": "2027-03-11",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "NRT"
+    },
+    {
+     "p": 1203,
+     "a": "2027-04-30",
+     "b": "2027-05-18",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-tokyo",
+     "c": "NRT"
     }
    ]
   },
@@ -185,6 +400,23 @@
    "c": "France",
    "r": "Europe",
    "f": [
+    {
+     "p": 1085,
+     "a": "2027-02-11",
+     "b": "2027-02-25",
+     "air": "Air France",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-paris.html?gl=US&hl=en-US",
+     "c": "CDG",
+     "n": "Nonstop."
+    },
+    {
+     "p": 1260,
+     "a": "2027-08-14",
+     "b": "2027-08-28",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-france",
+     "c": "CDG"
+    },
     {
      "p": 1325,
      "a": "2027-03-29",
@@ -234,12 +466,36 @@
    "r": "Asia",
    "f": [
     {
+     "p": 1191,
+     "a": "2027-03-26",
+     "b": "2027-04-23",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-india",
+     "c": "BOM"
+    },
+    {
      "p": 1342,
      "a": "2027-07-15",
      "b": "2027-08-10",
      "air": "Air France",
      "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix",
      "c": "BOM"
+    }
+   ]
+  },
+  {
+   "id": "BLR",
+   "n": "Bengaluru",
+   "c": "India",
+   "r": "Asia",
+   "f": [
+    {
+     "p": 1340,
+     "a": "2027-02-03",
+     "b": "2027-03-08",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-india",
+     "c": "BLR"
     }
    ]
   }
