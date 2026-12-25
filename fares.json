@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "cities": [
   {
    "id": "TPE",
@@ -521,6 +521,83 @@
      "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-rome.html?gl=US&hl=en-US",
      "c": "ROM",
      "n": "2 stops."
+    },
+    {
+     "p": 837,
+     "a": "2027-01-07",
+     "b": "2027-01-22",
+     "air": "British Airways",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-rome.html",
+     "c": "ROM",
+     "n": "1 stop."
+    }
+   ]
+  },
+  {
+   "id": "LIS",
+   "n": "Lisbon",
+   "c": "Portugal",
+   "r": "Europe",
+   "f": [
+    {
+     "p": 794,
+     "a": "2027-01-28",
+     "b": "2027-02-11",
+     "air": "Air France",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-lisbon.html?gl=US&hl=en-US",
+     "c": "LIS",
+     "n": "1 stop."
+    }
+   ]
+  },
+  {
+   "id": "AMS",
+   "n": "Amsterdam",
+   "c": "Netherlands",
+   "r": "Europe",
+   "f": [
+    {
+     "p": 884,
+     "a": "2027-02-18",
+     "b": "2027-03-04",
+     "air": "British Airways",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-amsterdam.html?gl=US&hl=en-US",
+     "c": "AMS",
+     "n": "1 stop."
+    }
+   ]
+  },
+  {
+   "id": "LIM",
+   "n": "Lima",
+   "c": "Peru",
+   "r": "Americas",
+   "f": [
+    {
+     "p": 864,
+     "a": "2027-01-21",
+     "b": "2027-02-05",
+     "air": "Aeromexico",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-lima.html?gl=US&hl=en-US",
+     "c": "LIM",
+     "n": "1 stop."
+    }
+   ]
+  },
+  {
+   "id": "BOG",
+   "n": "Bogotá",
+   "c": "Colombia",
+   "r": "Americas",
+   "f": [
+    {
+     "p": 563,
+     "a": "2027-02-20",
+     "b": "2027-03-08",
+     "air": "Frontier",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-bogota.html?gl=US&hl=en-US",
+     "c": "BOG",
+     "n": "1 stop."
     }
    ]
   }
