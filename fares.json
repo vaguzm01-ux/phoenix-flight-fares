@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "cities": [
   {
    "id": "TPE",
@@ -80,6 +80,14 @@
    "r": "Asia",
    "f": [
     {
+     "p": 816,
+     "a": "2027-04-09",
+     "b": "2027-04-25",
+     "air": "China Airlines",
+     "u": "https://flights.china-airlines.com/en-us/flights-from-phoenix-to-bangkok",
+     "c": "BKK"
+    },
+    {
      "p": 861,
      "a": "2027-03-05",
      "b": "2027-03-19",
@@ -112,6 +120,14 @@
      "c": "BKK"
     },
     {
+     "p": 942,
+     "a": "2027-05-01",
+     "b": "2027-05-18",
+     "air": "STARLUX",
+     "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-bangkok",
+     "c": "BKK"
+    },
+    {
      "p": 962,
      "a": "2027-04-20",
      "b": "2027-05-20",
@@ -126,22 +142,6 @@
      "air": "STARLUX",
      "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
      "c": "BKK"
-    },
-    {
-     "p": 962,
-     "a": "2027-04-27",
-     "b": "2027-05-20",
-     "air": "STARLUX",
-     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
-     "c": "BKK"
-    },
-    {
-     "p": 962,
-     "a": "2027-05-02",
-     "b": "2027-05-20",
-     "air": "STARLUX",
-     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-bangkok",
-     "c": "BKK"
     }
    ]
   },
@@ -151,6 +151,14 @@
    "c": "Philippines",
    "r": "Asia",
    "f": [
+    {
+     "p": 854,
+     "a": "2027-03-08",
+     "b": "2027-03-22",
+     "air": "United",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-manila.html?gl=US&hl=en-US",
+     "c": "MNL"
+    },
     {
      "p": 898,
      "a": "2027-02-03",
@@ -205,14 +213,6 @@
      "b": "2027-06-01",
      "air": "STARLUX",
      "u": "https://www.starlux-airlines.com/flights/en-us/flights-from-phoenix-to-philippines",
-     "c": "MNL"
-    },
-    {
-     "p": 942,
-     "a": "2027-01-19",
-     "b": "2027-02-11",
-     "air": "STARLUX",
-     "u": "https://www.starlux-airlines.com/flights/en/flights-from-phoenix-to-manila",
      "c": "MNL"
     }
    ]
@@ -399,6 +399,14 @@
      "air": "Virgin Atlantic",
      "u": "https://flights.virginatlantic.com/en-us/flights-from-phoenix-to-united-kingdom",
      "c": "LGW"
+    },
+    {
+     "p": 969,
+     "a": "2027-10-05",
+     "b": "2027-10-19",
+     "air": "Virgin Atlantic",
+     "u": "https://flights.virginatlantic.com/en-us/flights-from-phoenix-to-london",
+     "c": "LHR"
     }
    ]
   },
@@ -464,6 +472,14 @@
      "air": "Air France",
      "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-india",
      "c": "DEL"
+    },
+    {
+     "p": 1796,
+     "a": "2027-02-25",
+     "b": "2027-03-19",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-india",
+     "c": "DEL"
     }
    ]
   },
@@ -487,6 +503,14 @@
      "b": "2027-08-10",
      "air": "Air France",
      "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix",
+     "c": "BOM"
+    },
+    {
+     "p": 1395,
+     "a": "2026-12-29",
+     "b": "2027-02-23",
+     "air": "Air France",
+     "u": "https://wwws.airfrance.us/en-us/flights-from-phoenix-to-india",
      "c": "BOM"
     }
    ]
@@ -598,6 +622,22 @@
      "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-bogota.html?gl=US&hl=en-US",
      "c": "BOG",
      "n": "1 stop."
+    }
+   ]
+  },
+  {
+   "id": "BUE",
+   "n": "Buenos Aires",
+   "c": "Argentina",
+   "r": "Americas",
+   "f": [
+    {
+     "p": 1434,
+     "a": "2027-01-10",
+     "b": "2027-01-26",
+     "air": "Delta",
+     "u": "https://www.google.com/travel/flights/flights-from-phoenix-to-buenos-aires.html?gl=US&hl=en-US",
+     "c": "BUE"
     }
    ]
   }
